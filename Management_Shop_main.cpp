@@ -4,35 +4,35 @@ int main (){
     cout << fixed << setprecision(2);
     while (true){
         short choice;
-        cout << R"( 
-╔════════════════════════════════════════════════════╗
-║                  🛒 PRODUCT SHOP                   ║
-╠════════════════════════════════════════════════════╣
-║                                                    ║
-║  PRODUCT MANAGEMENT                                ║
-║  ────────────────────────────────────────────────  ║
-║   1. Add New Product                               ║
-║   2. Sell Product                                  ║
-║   3. Edit Product Name                             ║
-║   4. Edit Product Price                            ║
-║   5. Edit Offer Value                              ║
-║   6. Edit Product Quantity                         ║
-║                                                    ║
-║  PRODUCT INFORMATION                               ║
-║  ────────────────────────────────────────────────  ║
-║   7. View Available Quantity                       ║
-║   8. View All Products                             ║
-║   9. Search and View Product                       ║
-║                                                    ║
-║  SHOP STATISTICS                                   ║
-║  ────────────────────────────────────────────────  ║
-║   10.  View Number of Sales                        ║
-║   11. View Number of Purchases                     ║
-║   12. View Number of Product Types                 ║
-║   13. View Total Products in Shop                  ║
-║                                                    ║
-║   0. Exit                                          ║
-╚════════════════════════════════════════════════════╝
+        cout << R"(
++----------------------------------------------------+
+|                   PRODUCT SHOP                     |
++----------------------------------------------------+
+|                                                    |
+|  PRODUCT MANAGEMENT                                |
+|  ------------------------------------------------  |
+|   1. Add New Product                               |
+|   2. Sell Product                                  |
+|   3. Edit Product Name                             |
+|   4. Edit Product Price                            |
+|   5. Edit Offer Value                              |
+|   6. Edit Product Quantity                         |
+|                                                    |
+|  PRODUCT INFORMATION                               |
+|  ------------------------------------------------  |
+|   7. View Available Quantity                       |
+|   8. View All Products                             |
+|   9. Search and View Product                       |
+|                                                    |
+|  SHOP STATISTICS                                   |
+|  ------------------------------------------------  |
+|   10. View Number of Sales                         |
+|   11. View Number of Purchases                     |
+|   12. View Number of Product Types                 |
+|   13. View Total Products in Shop                  |
+|                                                    |
+|   0. Exit                                          |
++----------------------------------------------------+
 
 Enter your choice: )" << "\n";
 
@@ -47,10 +47,10 @@ while(cin.fail()){
 switch (choice) {
     case 0 : {
         cout << R"(
-========================================
-Thank you for using Electronic Shop!
-        Have a great day!
-========================================)" << "\n";
+=======================================
+     Thank you for using Our Shop!
+           Have a great day!
+=======================================)" << "\n";
         
             return 0;
     }

@@ -1,4 +1,4 @@
-
+    
 #include "Management_Shop.h"
 using namespace std;
 
@@ -408,7 +408,7 @@ int Total_Products (){
 ////////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////
 void All_Products (){
-    cout << "===== ALL PRODUCTS IN THE SHOP =====\n\n";
+    cout << "\n===== ALL PRODUCTS IN THE SHOP =====\n\n";
     for (const auto& P : products){
         P.InfoProduct();
     }
